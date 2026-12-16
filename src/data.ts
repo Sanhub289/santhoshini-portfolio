@@ -90,7 +90,21 @@ export const skills: SkillRow[] = [
 
 export const jobs: Job[] = [
   {
-    period: 'May 2025 – Present',
+    period: 'April 2026 – Present',
+    company: 'JP Morgan Chase & Co.',
+    role: 'Full-Stack Software Engineer',
+    client: 'Mortgage Capital Markets Platform',
+    bullets: [
+      'Develop full-stack features for a mortgage capital markets platform, supporting loan pipeline management and commitments from loan acquisition through investor placement using Angular, React, JavaScript, Java Spring Boot microservices, and Node.js Lambda functions.',
+      'Build high-throughput loan ingestion workflows supporting thousands of concurrent users and large file uploads containing thousands of 180-field loan records, using DynamoDB to support 10,000+ loans and approximately 400,000 field validations per batch run.',
+      'Develop fault-tolerant file upload and processing pipelines using Kafka topic batching and Amazon SQS-based parsing, enabling recovery from service failures without requiring users to re-upload files, with AWS Auto Scaling supporting application availability.',
+      'Design a configuration-driven framework that generates frontend UI components and backend validations for 40+ fields using Amazon S3 configurations, with application-level caching and on-demand refresh to support field and validation rule changes without code modifications or redeployment.',
+      'Develop AI-assisted code review agents using GitHub Copilot and integrate them into CI/CD pipelines to automate code review workflows and maintain consistent engineering standards.'
+    ],
+    env: ['Java', 'Spring Boot', 'JavaScript', 'Angular', 'React', 'Node.js', 'AWS Lambda', 'DynamoDB', 'Apache Kafka', 'SQS', 'S3', 'AWS Auto Scaling', 'GitHub Copilot', 'CI/CD'],
+  },
+  {
+    period: 'May 2025 – March 2026',
     company: 'GSTV',
     role: 'Software Engineer',
     client: 'Digital Media · Large-Scale Content Distribution Platform',
@@ -106,8 +120,8 @@ export const jobs: Job[] = [
   },
   {
     period: 'Dec 2023 – Apr 2025',
-    company: 'Nomura',
-    role: 'Full Stack Developer',
+    company: 'Avan IT LLC',
+    role: 'Programmer Analyst Intern',
     client: 'Financial Services · Global Investment Bank',
     bullets: [
       'Developed and maintained backend services and REST APIs in Java, Springboot, Node.js and JavaScript for seamless frontend-backend integration in a regulated financial environment.',
@@ -117,9 +131,9 @@ export const jobs: Job[] = [
     env: ['Java', 'Springboot', 'Node.js', 'JavaScript', 'REST APIs', 'Oracle', 'Azure SQL', 'AKS'],
   },
   {
-    period: 'March 2021 – Nov 2022',
-    company: 'Texas Review',
-    role: 'Developer',
+    period: 'Sep 2020 – Nov 2022',
+    company: 'Zensar Technologies',
+    role: 'Software Engineer',
     client: 'EdTech · Web Application Development',
     bullets: [
       'Built and maintained scalable web applications using Java, React.js, and JavaScript with responsive, cross-browser-compatible UIs.',

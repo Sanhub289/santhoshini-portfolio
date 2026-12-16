@@ -30,10 +30,10 @@ export function renderHero(photoSrc: string): string {
           </p>
           <div class="hero-cta">
             <a href="#experience" class="btn btn-primary">View Experience</a>
-            <a href="mailto:santhoshini.hub@gmail.com" class="btn btn-ghost">Get in Touch</a>
+            <a href="mailto:santhoshinivallakatla28@gmail.com" class="btn btn-ghost">Get in Touch</a>
           </div>
           <div class="hero-stats">
-            <div class="h-stat"><div class="h-stat-n">5+</div><div class="h-stat-l">Years building</div></div>
+            <div class="h-stat"><div class="h-stat-n">4+</div><div class="h-stat-l">Years building</div></div>
             <div class="h-stat"><div class="h-stat-n">3</div><div class="h-stat-l">Cloud platforms</div></div>
             <div class="h-stat"><div class="h-stat-n">AWS</div><div class="h-stat-l">Certified SA</div></div>
           </div>
@@ -159,13 +159,13 @@ export function renderEducation(edu: Education[]): string {
           </div>
           <div>
             <p class="sub-heading">Certifications</p>
-            <div class="cert-card">
+            <a class="cert-card" href="https://www.credly.com/badges/115f6373-2be0-42e0-8233-661bdc27ae80" target="_blank" rel="noopener noreferrer" aria-label="View AWS Certified Solutions Architect – Associate badge on Credly">
               <div class="cert-icon">🏅</div>
               <div>
-                <div class="cert-name">AWS Certified Solutions Architect</div>
-                <div class="cert-issuer">Amazon Web Services · Associate</div>
+                <div class="cert-name">AWS Certified Solutions Architect – Associate</div>
+                <div class="cert-issuer">Amazon Web Services Training and Certification · Issued Apr 2025 · Expires Apr 2028</div>
               </div>
-            </div>
+            </a>
           </div>
         </div>
       </div>
